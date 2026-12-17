@@ -84,6 +84,11 @@
         </article>
         <article class="project-row">
           <div class="project-row-meta"><span>08</span></div>
+          <div class="project-row-body"><h3>Real-Time Perception Scheduling &amp; Optimization</h3><p>Developed deadline-aware scheduling algorithms for YOLOv8-based autonomous vehicle perception. Consolidated LiDAR bounding boxes, prioritized tasks by object depth and response budgets, and batched similar-size regions. In simulation, consolidation reduced scheduled tasks by 61.9%, while deadline-aware scheduling reduced deadline misses by 63.6% relative to consolidated shortest-job-first scheduling.</p><div class="tags"><span>Python</span><span>PyTorch</span><span>YOLOv8</span><span>LiDAR</span><span>Real-Time Scheduling</span></div></div>
+          <details><summary>Project notes <span aria-hidden="true">+</span></summary><p>Depth-based prioritization eliminated priority inversions in the evaluated dataset. Region consolidation increased ground-truth box coverage from 71.2% to 90.9%. Similar-size batching reduced the simulated deadline miss rate by a further 14% relative to the MP2 scheduling policy on the full 198-frame dataset, without increasing worst-case response times across depth groups. Also evaluated shelf-based canvas packing, reducing inference calls from 1,354 to 198 at the expense of deadline compliance.</p></details>
+        </article>
+        <article class="project-row">
+          <div class="project-row-meta"><span>09</span></div>
           <div class="project-row-body">
             <h3>Camera-Based Heartbeat Sensor</h3>
             <p>Developed a real-time Android heart-rate estimation app in Java using camera-based photoplethysmography (PPG). The signal-processing pipeline resamples fingertip intensity at 30 Hz, removes baseline drift, filters the 42–210 BPM band, and combines FFT peak estimation with pulse-spacing analysis.</p>
@@ -93,12 +98,12 @@
           <details><summary>Project notes <span aria-hidden="true">+</span></summary><p>Implemented a 4th-order Butterworth band-pass filter, a Hann-windowed 8192-point FFT, and signal-quality checks for motion, clipping, periodicity, and agreement between estimators. Across 40 trials, the prototype achieved 0.07 BPM mean absolute error against known-rate blinking inputs and 2.45 BPM at rest against an Apple Watch, rejecting all 10 deliberately invalid input trials.</p></details>
         </article>
         <article class="project-row">
-          <div class="project-row-meta"><span>09</span></div>
+          <div class="project-row-meta"><span>10</span></div>
           <div class="project-row-body"><h3>Guitar Auto-Tuner</h3><p>Designed frequency-selective circuits and motor-control hardware to automatically adjust a guitar’s tuning pegs.</p><div class="tags"><span>LTspice</span><span>Analog circuits</span><span>H-bridge</span></div></div>
           <details><summary>Project notes <span aria-hidden="true">+</span></summary><p>Band-pass filters and peak detection isolate tones; comparator circuits and an H-bridge drive the tuning motor. Breadboard prototypes were checked with audio input and oscilloscope measurements.</p></details>
         </article>
         <article class="project-row">
-          <div class="project-row-meta"><span>10</span></div>
+          <div class="project-row-meta"><span>11</span></div>
           <div class="project-row-body"><h3>GPT-2 Inference Optimization</h3><p>Optimized CUDA kernels for attention, normalization, activation functions, and matrix multiplication, achieving a 9.7× inference speedup.</p><div class="tags"><span>CUDA</span><span>Nsight Systems</span><span>Nsight Compute</span></div></div>
           <details><summary>Project notes <span aria-hidden="true">+</span></summary><p>Used profiling to examine kernel timing, memory traffic, cache behavior, and occupancy, then focused optimization work on measured bottlenecks.</p></details>
         </article>
